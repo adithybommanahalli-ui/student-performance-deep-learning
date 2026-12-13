@@ -181,3 +181,15 @@ python src/predict.py --attendance 35 --internal 25 --assignment 30 --hours 1 --
 - Output Activation: **Softmax**
 - Loss Function: **Categorical Cross-Entropy**
 - Optimizer: **SGD**
+
+---
+
+## About this fork
+
+This repository is a fork of [Itachimsd7/student-performance-deep-learning](https://github.com/Itachimsd7/student-performance-deep-learning).
+
+To review the experiment before retraining, compare the [saved model files](models/) with the [run outputs](outputs/). The [Streamlit app](app.py) provides the interactive view, and [src](src/) contains the data and training scripts.
+
+## Author of the fork notes
+
+Aditya Basavaraj
